@@ -6,6 +6,8 @@ Pedra, papel e tesoura contra o computador, com placar em tempo real.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+**[Acesse online](https://kauacarrijo.github.io/rock-paper-scissors/)**
+
 ![Tela do projeto JokenPô](docs/preview.jpg)
 
 ## Funcionalidades
